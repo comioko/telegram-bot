@@ -1,0 +1,20 @@
+package github.comioko.config;
+
+import jakarta.annotation.Resource;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.telegram.telegrambots.client.okhttp.OkHttpTelegramClient;
+import org.telegram.telegrambots.meta.generics.TelegramClient;
+
+@Configuration
+public class TelegramConfig {
+
+    @Resource
+    private BotConfig botConfig;
+
+    @Bean
+    public TelegramClient telegramClient() {
+        // 通过 BotConfig 获取 token，实例化实现类
+        return new OkHttpTelegramClient(botConfig.getToken());
+    }
+}

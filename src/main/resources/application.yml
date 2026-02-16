@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: telegram-bot
+server:
+  port: 9091
+bot:
+  token: 8242802135:AAF8H2hWWrrG6LlTCUmqeIWcS9o5Kcc9XIM
+  channelId:
+  username: comioko_bot
+  whitelist:
+  blacklist:
